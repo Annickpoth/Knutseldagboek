@@ -1,5 +1,11 @@
 Progress:
+---
+**Maandag 30 november** Deze dag kregen wij een les over HTML, dit vond ik dus echt onwijs nuttig en dit was de theorie die ik afgelopen weken gemist heb in het proces. Dit had ik graag in week 1 willen krijgen zodat ik het beter zou begrijpen maar ik ben blij dat ik het nu nog wel gekregen heb. Verder zijn we begonnen met een formulier toevoegen in onze webpagina.Ik was deze dag dus ook helemaal kwijt welk bestand nou live updates deed op mijn website. Justus heeft dit voor mij gefixt. Thanks for that! <img width="1105" height="466" alt="Scherm­afbeelding 2026-11-30 om 14 29 34" src="https://github.com/user-attachments/assets/80f2eb32-9e1c-4a3a-97c3-6eb0c24307ca" />
 
+
+--- 
+
+**Vrijdag 27 november** Deze dag hadden we gesprekken met de docent een een studentenbegeleider. Dit ging erg goed, ik heb voor alles voldoende beoordeling gehad. Puntjes die ik nog ga verbeteren: Responsive verbeteren en practica inhalen die ik niet gedaan heb. De aankomende tijd ga ik wat meer mijzelf belonen met kleine stapjes om mijn motivatie te verhogen
 
 --- 
 **Donderdag 26 november** Laatste loodjes voordat ik het inlever: ik heb de vakjes ingevuld en de hoekjes afgerond. Ik ben dus oprecht heel trots op hoe ver ik het al geschopt heb. Ik ben hier trots op omdat ik heel erg het gevoel heb dat ik vastloop in dit proces, het voelt een beetje als een nieuwe taal leren die je gewoon nog niet begrijpt. Maar het begint me aardig te lukken! 
