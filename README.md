@@ -1,5 +1,9 @@
 Progress:
 ---
+**Woensdag 2 december** Deze dag heb ik geprobeerd de feedback van vorige feedbacksessie te verbeteren, dit is deels gelukt namelijk: Ik heb de H1 opgelost, deze staat nu bovenaan en heeft de stroke die ik wou. Ook heb ik Moes schaalbaar gemaakt. Aan de tekstkopjes moet ik nog werken maar daar wil ik nog illustraties ipv tekst. Ook heb ik alle foto's die ik gebruikt heb een alt tekst gegeven.<img width="1399" height="940" alt="Scherm­afbeelding 2026-12-02 om 14 04 25" src="https://github.com/user-attachments/assets/20d7f252-e76e-4739-b03e-ae52dd5eb1dd" />
+
+
+---
 **Maandag 30 november** Deze dag kregen wij een les over HTML, dit vond ik dus echt onwijs nuttig en dit was de theorie die ik afgelopen weken gemist heb in het proces. Dit had ik graag in week 1 willen krijgen zodat ik het beter zou begrijpen maar ik ben blij dat ik het nu nog wel gekregen heb. Verder zijn we begonnen met een formulier toevoegen in onze webpagina.Ik was deze dag dus ook helemaal kwijt welk bestand nou live updates deed op mijn website. Justus heeft dit voor mij gefixt. Thanks for that! <img width="1105" height="466" alt="Scherm­afbeelding 2026-11-30 om 14 29 34" src="https://github.com/user-attachments/assets/80f2eb32-9e1c-4a3a-97c3-6eb0c24307ca" />
 
 
