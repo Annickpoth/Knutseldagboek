@@ -1,5 +1,10 @@
 Progress:
 ---
+**Donderdag 3 december** Formulier kleine upgrade gegeven, eerst was het: <img width="1105" height="466" alt="Scherm­afbeelding 2026-11-30 om 14 29 34" src="https://github.com/user-attachments/assets/80f2eb32-9e1c-4a3a-97c3-6eb0c24307ca" /> Daarna was het: <img width="1511" height="481" alt="Scherm­afbeelding 2026-12-03 om 19 22 18" src="https://github.com/user-attachments/assets/54dae690-330e-4f37-b652-aba5a9bac441" /> 
+
+en uiteindelijk, einde dag was het: <img width="522" height="644" alt="Scherm­afbeelding 2026-12-03 om 19 30 11" src="https://github.com/user-attachments/assets/437eb338-df09-4b78-83d5-2550f834d5fd" />
+
+---
 **Woensdag 2 december** Deze dag heb ik geprobeerd de feedback van vorige feedbacksessie te verbeteren, dit is deels gelukt namelijk: Ik heb de H1 opgelost, deze staat nu bovenaan en heeft de stroke die ik wou. Ook heb ik Moes schaalbaar gemaakt. Aan de tekstkopjes moet ik nog werken maar daar wil ik nog illustraties ipv tekst. Ook heb ik alle foto's die ik gebruikt heb een alt tekst gegeven.<img width="1399" height="940" alt="Scherm­afbeelding 2026-12-02 om 14 04 25" src="https://github.com/user-attachments/assets/20d7f252-e76e-4739-b03e-ae52dd5eb1dd" />
 
 
