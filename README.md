@@ -1,5 +1,8 @@
 Progress:
 ---
+**Vrijdag 4 december** Vandaag had ik een gesprek met Vasilis over mijn voortgang, hierin gaf ik aan dat ik het allemaal heel moeilijk vindt omdat het me veel tijd kost. Het kost mij veel tijd omdat ik veel tijd nodig heb om HTML en CSS te begrijpen. Ook ben ik erg dyslectisch waardoor ik de practica heel lang moet lezen voordat ik het begrijp. Wel ben ik blij dat er gewoon wat staat op mijn pagina nu waar ik wel trots op ben. Vasilis gaf me het advies om in blokjes te gaan werken en dat ga ik proberen.
+
+---
 **Donderdag 3 december** Formulier kleine upgrade gegeven, eerst was het: <img width="1105" height="466" alt="Scherm­afbeelding 2026-11-30 om 14 29 34" src="https://github.com/user-attachments/assets/80f2eb32-9e1c-4a3a-97c3-6eb0c24307ca" /> Daarna was het: <img width="1511" height="481" alt="Scherm­afbeelding 2026-12-03 om 19 22 18" src="https://github.com/user-attachments/assets/54dae690-330e-4f37-b652-aba5a9bac441" /> 
 
 en uiteindelijk, einde dag was het: <img width="522" height="644" alt="Scherm­afbeelding 2026-12-03 om 19 30 11" src="https://github.com/user-attachments/assets/437eb338-df09-4b78-83d5-2550f834d5fd" />
