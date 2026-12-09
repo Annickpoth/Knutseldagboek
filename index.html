@@ -21,37 +21,75 @@
       <source
         srcset="./images/moesjestuin-04.svg"
         media="(prefers-color-scheme: dark)"
+        alt="Darkmode sky"
       />
-      <img src="./images/Moesjestuin-03.svg" />
+      <img src="./images/Moesjestuin-03.svg" alt="Lightmode sky" />
     </picture>
-    <!-- <img src="../images/moesjestuin-03.svg" /> -->
+
     <header>
-      <h2>Welkom in</h2>
-      <h1>MoesjesTuin</h1>
+      <h1>
+        Welkom in <br />
+        MoesjesTuin
+      </h1>
     </header>
 
     <main>
-      <img src="images/Moes.svg" />
+      <img src="images/Moes.svg" alt="Moes" />
       <ul>
         <li>
-          <h2>Paardrijden</h2>
+          <h3>Paardrijden</h3>
           <p>Sinds een korte tijd ben ik weer begonnen met paardrijden.</p>
         </li>
         <li>
-          <h2>Terrassen</h2>
+          <h3>Terrassen</h3>
           <p>Lekkere drankjes drinken vind ik geen straf!</p>
         </li>
         <li>
-          <h2>Werken</h2>
+          <h3>Werken</h3>
           <p>ik heb het altijd erg gezellig op mijn werk</p>
         </li>
         <li>
-          <h2>Gamen</h2>
+          <h3>Gamen</h3>
           <p>
             Ik vind het leuk om spelletjes te spelen met vrienden/vriendinnen
           </p>
         </li>
       </ul>
     </main>
+
+    <footer>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+          <label>
+            Naam
+            <input type="text" name="naam" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="mail" />
+          </label>
+          <label>
+            Berichtje
+            <textarea name="bericht"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Even checken</legend>
+          <label>
+            <input type="checkbox" />
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
+            maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+        </fieldset>
+        <button>Versturen</button>
+      </form>
+    </footer>
   </body>
 </html>
+
