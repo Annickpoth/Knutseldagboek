@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Laag_1" data-name="Laag 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170.08 124.95">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke-width: 10px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #29190f;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: #2c1600;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M111.9,70.53c-18.05,18.04-40.62,24.74-50.41,14.95-9.79-9.79-3.1-32.36,14.95-50.41"/>
+  <path class="cls-2" d="M68.21,27.14h15.37v5.07h-12.67c-1.49,0-2.7-1.21-2.7-2.69V27.14H68.21Z" transform="translate(43.21 -44.97) rotate(45)"/>
+  <path class="cls-2" d="M109.33,68.65h15.29v.92c0,2.29-1.86,4.15-4.15,4.15h-11.14V68.65H109.33Z" transform="translate(84.59 -61.87) rotate(45)"/>
+</svg>
