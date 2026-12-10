@@ -3,16 +3,22 @@
 **************************/
 
 @font-face {
-  font-family: "Comic Relief";
-  src: url(../fonts/ComicRelief-Regular.woff2);
+  font-family: "Geagu";
+  src: url(../fonts/Gaegu-Regular.ttf);
   font-weight: 400;
   font-style: normal;
 }
-@layer basis {
-  :root {
-    --card-color: #f2ecec;
-    --card-background: #4a2b0f;
-  }
+@font-face {
+  font-family: "Geagu light";
+  src: url(../fonts/Gaegu-Light.ttf);
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Geagu dikkie";
+  src: url(../fonts/Gaegu-bold.ttf);
+  font-weight: 400;
+  font-style: normal;
 }
 
 /**************************
@@ -33,8 +39,9 @@ html {
   box-sizing: border-box;
 }
 h1 {
-  font-size: 10fr;
-  margin-top: 210px;
+  font-size: 300%;
+  font-family: "geagu";
+  margin-top: 14%;
   text-align: center;
   color: white;
   text-shadow:
@@ -42,25 +49,36 @@ h1 {
     2px -2px 0 black,
     -2px 2px 0 black,
     2px 2px 0 black;
+  display: flex;
+  place-content: center;
+}
+h2 {
+  color: white;
+  font-family: "geagu";
+  font-size: 2.5em;
+  margin-top: 15%;
+  display: flex;
+  place-content: center;
+}
+h3 {
+  font-family: "geagu";
+  font-size: 1.5em;
+  display: flex;
+  place-content: center;
+}
+p {
+  font-family: "geagu light";
+  font-size: 1.2em;
 }
 
 header {
 }
 
 body {
-  font-family: "Comic Relief", system-ui;
+  font-family: "geagu", system-ui;
   /* background-image: url("../images/moesjestuin-03.svg"); */
   background-size: cover;
   background-position: top;
-}
-h1 {
-  display: flex;
-  place-content: center;
-}
-h2 {
-  margin-top: 15%;
-  display: flex;
-  place-content: center;
 }
 
 picture {
@@ -78,26 +96,7 @@ picture {
 **************************/
 
 main {
-  li {
-    background-color: var(--card-background);
-    color: var(--card-color);
-    padding: 50%;
-    margin-left: 150px;
-    margin-top: 400px;
-    border-radius: 30px;
-  }
-
-  ul {
-    display: grid;
-    grid-template-columns: 10em 10em 10em;
-    grid-template-rows: 10em 10em 10em;
-    place-items: center;
-    gap: 25em;
-    list-style-type: none;
-    repeat: (auto-fit, 10em);
-  }
-
-  img {
+  article {
     display: block;
     margin-left: 35%;
     margin-top: 10%;
@@ -111,16 +110,39 @@ main {
         auto;
     }
   }
+  li {
+    width: 175%;
+    margin-left: 100%;
+    margin-top: 150%;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: 20% 20%;
+    grid-template-rows: 10% 10%;
+    place-items: center;
+    gap: 30%;
+    list-style-type: none;
+    repeat: (auto-fit);
+
+    &:hover {
+      cursor: pointer;
+    }
+  }
 }
 
 footer {
   form {
-    max-width: 30em;
+    margin-block-start: 10em;
+    color: white;
+    max-width: 100em;
+    display: grid;
+    place-items: center;
   }
   label {
     display: grid;
-    gap: 0.25em;
-    margin-block-end: 1em;
+    gap: 0.5em;
+    margin-block-end: 0.3em;
   }
   label:has(input[type="checkbox"]) {
     display: flex;
@@ -133,26 +155,34 @@ footer {
     caret-color: black;
   }
   fieldset {
+    background: rgb(80, 45, 31);
+    margin-block-end: 2.5em;
     border: none;
-    padding: 1em;
-  }
-  fieldset {
-    border: none;
-    padding: 1em;
-    background: white;
-    margin-block-end: 1em;
+    width: 40em;
   }
   legend {
     background: inherit;
-    width: 100%;
-    margin: 0 -1em;
-    padding: 0.5em 1em 0;
+    font-size: 1.5em;
+    margin-left: -12px;
+    margin-right: -12px;
+    padding: 0.5em 7.5em 0em 7.5em;
+    text-align: center;
     font-weight: bold;
+  }
+  button {
+    width: 40em;
+    height: 200%;
+    color: black;
+    font-size: 16px;
+  }
+  .checkbox {
+    background-color: pink;
   }
 }
 
 /**************************
 * MARK: Section ...
 **************************/
+
 
 
