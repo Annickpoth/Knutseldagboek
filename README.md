@@ -1,5 +1,21 @@
 Progress:
 ---
+**Donderdag 10 december**
+Voor de laatste inlevering wou ik graag wel nog de holletjes toegevoegd hebben, dat heb ik gedaan, dus eerst was het: <img width="1512" height="863" alt="Scherm­afbeelding 2026-12-10 om 14 16 37" src="https://github.com/user-attachments/assets/2ac0b47d-039e-4576-a315-5ac23e2b5889" />
+en nu is het:
+<img width="1512" height="864" alt="Scherm­afbeelding 2026-12-10 om 15 50 33" src="https://github.com/user-attachments/assets/15a5cff4-fea3-4cae-8ea8-a542e70758ce" />
+Dit heb ik zelf geïllustreerd in illustrator <img width="854" height="373" alt="Scherm­afbeelding 2026-12-10 om 15 52 09" src="https://github.com/user-attachments/assets/bf8b8e55-d0b6-4f2b-8f67-118018b0abf8" />
+
+
+
+
+---
+**Woensdag 9 december**
+Formulier prettier maken: Is aardig goed gelukt ik ben echt heel blij met hoe het er nu uitziet:<img width="1510" height="861" alt="Scherm­afbeelding 2026-12-09 om 12 06 37" src="https://github.com/user-attachments/assets/60fe482e-dfee-49e5-86c9-a1e4c167225b" />
+En zo begon ik de dag: <img width="522" height="644" alt="Scherm­afbeelding 2026-12-03 om 19 30 11" src="https://github.com/user-attachments/assets/437eb338-df09-4b78-83d5-2550f834d5fd" />
+
+
+---
 **Vrijdag 4 december** Vandaag had ik een gesprek met Vasilis over mijn voortgang, hierin gaf ik aan dat ik het allemaal heel moeilijk vindt omdat het me veel tijd kost. Het kost mij veel tijd omdat ik veel tijd nodig heb om HTML en CSS te begrijpen. Ook ben ik erg dyslectisch waardoor ik de practica heel lang moet lezen voordat ik het begrijp. Wel ben ik blij dat er gewoon wat staat op mijn pagina nu waar ik wel trots op ben. Vasilis gaf me het advies om in blokjes te gaan werken en dat ga ik proberen.
 
 Ook ben ik naar het practicum geweest vandaag:
