@@ -1,5 +1,12 @@
 Progress:
 ---
+**Vrijdag 11 december**
+<br><br>Voortgangsgesprek:<br>
+Mijn eigen mening: Ik ben heel erg blij dat het me nu eindelijk lukt om te coderen en om dingen op de plek te krijgen waar en hoe ik ze wil hebben. Dit zie ik als een klein celebration momentje die ik momenteel aan het vieren ben. Dat mijn website nog niet helemaal toegankelijk is daar ben ik mij bewust van, dit is de volgende stap die ik moet en ga zetten.
+
+Visilis zei: Je webpagina ziet er mooi uit, toegankelijkheidstesten zijn belangrijk en moet je zelf kunnen. Je loopt hierin wel achter en ik zou deze verandering graag nog willen zien, dit maakt je website niet alleen mooi, maar ook goed.
+
+--- 
 **Donderdag 10 december**
 Voor de laatste inlevering wou ik graag wel nog de holletjes toegevoegd hebben, dat heb ik gedaan, dus eerst was het: <img width="1512" height="863" alt="Scherm­afbeelding 2026-12-10 om 14 16 37" src="https://github.com/user-attachments/assets/2ac0b47d-039e-4576-a315-5ac23e2b5889" />
 en nu is het:
