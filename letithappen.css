@@ -1,0 +1,36 @@
+/* MARK: fonts */
+@font-face {
+  font-family: "Seraphs";
+  src: url("fonts/font/SeraphsVF.woff") format("woff"); /* Modern Browsers */
+}
+/* MARK: items */
+article {
+  width: 5%;
+}
+body {
+  font-family: "Seraphs";
+  max-width: 50%;
+}
+main {
+  min-width: 400px;
+  background-color: white;
+  border-radius: 25px;
+  padding: 40px;
+  margin-left: 40px;
+  margin-top: 40px;
+}
+h2 {
+  font-size: 16px;
+}
+h3 {
+  font-size: 20px;
+}
+picture {
+  img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -1;
+  }
+}
