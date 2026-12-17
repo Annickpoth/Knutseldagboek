@@ -72,6 +72,10 @@ p {
 }
 
 header {
+  width: 4%;
+  place-content: right;
+  margin-left: 95%;
+  margin-bottom: -100px;
 }
 
 body {
@@ -179,6 +183,11 @@ footer {
     background-color: pink;
   }
 }
+
+/**************************
+* MARK: Section ...
+**************************/
+
 
 /**************************
 * MARK: Section ...
