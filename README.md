@@ -21,8 +21,7 @@ En na het opnieuw volgen van deze stappen ben ik op dag 2 geëindigd met:
 Waar ben ik tegenaan gelopen tijdens deze dag? Ik ben dus heel onbewust begonnen met mijn website coderen op desktop formaat waardoor het dus nu een uitdaging is om een mobile versie te maken ipv van mobile naar desktop. Na zelf veel proberen met in de min werken (wat dus niet lukte) heb ik chatgpt om hulp gevraagd en uiteindelijk na een paar herstel opdrachten zijn we tot een werkende oplossing gekomen, hierbij heb ik uiteraard niet alleen het antwoord opgenomen maar ook gelezen waarom dit de oplossing is om hier ook echt wat van te leren.:<img width="1042" height="743" alt="Scherm­afbeelding 2026-12-28 om 15 54 52" src="https://github.com/user-attachments/assets/8af9fcbc-a0b2-4d0e-a297-1600c8ae23ad" />
 <img width="812" height="704" alt="Scherm­afbeelding 2026-12-28 om 15 55 00" src="https://github.com/user-attachments/assets/176799dd-efb0-4eb0-bcb6-a1b2f1e76a2d" /> <br>
 Nu dit werkt kan ik eindelijk verder gaan kijken met een ook redelijk juist geschaalde mobile versie achtergrond:
-
-
+<img width="263" height="426" alt="Scherm­afbeelding 2026-12-28 om 16 20 49" src="https://github.com/user-attachments/assets/2d2811a0-a962-455f-a9ba-56ec091141be" />
 
 
 
