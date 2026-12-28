@@ -87,15 +87,29 @@ picture {
     position: absolute;
     top: 0;
     left: 0;
+    width: 100%;
     z-index: -1;
+    overflow: hidden;
 }
 
 picture img {
     width: 100%;
-    height: 100%;
     object-fit: cover;
-    object-position: center top;
     display: block;
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+    picture img {
+        transform: translateY(-25%);
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    picture img {
+        transform: translateY(0);
+    }
 }
 /**************************
 * MARK: Main
@@ -106,7 +120,8 @@ main {
     display: block;
     max-width: 24em;
     min-width: 10em;
-   margin-left: 37%;
+    margin-left: 37%;
+    margin-top:10em;
 
     &:hover {
       cursor:
@@ -126,19 +141,18 @@ main {
   }
   li{  
     list-style-type: none;
-    max-width:48em;
+    max-width:32em;
 	  display:grid;
-    grid-template-columns:1fr max-content;
+    grid-template-columns:10fr max-content;
 	  grid-template-rows:auto auto auto 1fr auto;
   }
 }
 
 footer {
   form {
-    margin-block-start: 10em;
+    margin-block-start: 1em;
     color: white;
     max-width: 100em;
-    min-width: 100em;
     display: grid;
     place-items: center;
   }
@@ -153,7 +167,7 @@ footer {
   }
   textarea {
     field-sizing: content;
-    min-height: 10lh;
+    min-height: 6lh;
     padding: 1em;
     caret-color: black;
   }
@@ -161,19 +175,19 @@ footer {
     background: rgb(80, 45, 31);
     margin-block-end: 2.5em;
     border: none;
-    width: 40em;
+    width: 20em;
   }
   legend {
     background: inherit;
     font-size: 1.5em;
     margin-left: -12px;
     margin-right: -12px;
-    padding: 0.5em 7.5em 0em 7.5em;
+    padding: 2em 7.5em 0em 7.5em;
     text-align: center;
     font-weight: bold;
   }
   button {
-    width: 40em;
+    width: 30em;
     height: 200%;
     color: black;
     font-size: 16px;
@@ -186,6 +200,7 @@ footer {
 /**************************
 * MARK: Section ...
 **************************/
+
 
 
 
