@@ -1,205 +1,98 @@
-/**************************
-* MARK: Fonts
-**************************/
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="jouw naam" />
+    <meta name="color-scheme" content="dark light" />
 
-@font-face {
-  font-family: "Geagu";
-  src: url(../fonts/Gaegu-Regular.ttf);
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Geagu light";
-  src: url(../fonts/Gaegu-Light.ttf);
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Geagu dikkie";
-  src: url(../fonts/Gaegu-bold.ttf);
-  font-weight: 400;
-  font-style: normal;
-}
+    <title>Digital garden van Annick</title>
+    <link rel="stylesheet" href="./css/normal.css" />
 
-/**************************
-* MARK: Custom properties
-**************************/
+    <!-- Voeg jouw eigen domein toe in data-page -->
+    <script
+      data-page="https://moesjestuin.nl"
+      src="./scripts/main.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <picture>
+      <source
+        srcset="./images/moesjestuin-04.svg"
+        media="(prefers-color-scheme: dark)"
+        alt="Darkmode sky"
+      />
+      <img src="./images/Moesjestuin-03.svg" alt="Lightmode sky" />
+    </picture>
 
-html {
-  color-scheme: light dark;
-}
+    <header>
+      <article>
+        <a href="letithappen.html">
+          <img src="images/muzieknootje.svg" alt="songtekst" />
+        </a>
+      </article>
+    </header>
 
-/**************************
-* MARK: Algemene Styling
-**************************/
+    <main>
+      <h1>
+        Welkom in <br />
+        MoesjesTuin
+      </h1>
+      <article>
+        <img src="images/Moes.svg" alt="Moes" />
+      </article>
 
-*,
-*::after,
-*::before {
-  box-sizing: border-box;
-}
-body {
-  font-family: "geagu", system-ui;
-  background-size: cover;
-  background-position: top;
-}
-h1 {
-  font-size: 300%;
-  font-family: "geagu";
-  margin-top: 14%;
-  text-align: center;
-  color: white;
-  text-shadow:
-    -2px -2px 0 black,
-    2px -2px 0 black,
-    -2px 2px 0 black,
-    2px 2px 0 black;
-  display: flex;
-  place-content: center;
-}
-h2 {
-  color: white;
-  font-family: "geagu";
-  font-size: 2.5em;
-  margin-top: 15%;
-  display: flex;
-  place-content: center;
-}
-h3 {
-  font-family: "geagu";
-  font-size: 1.5em;
-  display: flex;
-  place-content: center;
-}
-p {
-  font-family: "geagu light";
-  font-size: 1.2em;
-}
+      <ul>
+        <li>
+          <img src="images/holletje-3.svg" alt="paardrijden" />
+        </li>
+        <li>
+          <img src="images/Holletje-1.svg" alt="Terassen" />
+        </li>
+        <li>
+          <img src="images/Holletje-2.svg" alt="Werken" />
+        </li>
+        <li>
+          <img src="images/holletje-4.svg" alt="gamen" />
+        </li>
+      </ul>
+    </main>
 
-header {
-  width: 4%;
-  place-content: right;
-  margin-left: 95%;
-  margin-bottom: -100px;
-}
+    <footer>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <fieldset>
+          <legend>Laat een berichtje achter!</legend>
+          <label>
+            Naam
+            <input type="text" name="naam" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="mail" />
+          </label>
+          <label>
+            Berichtje
+            <textarea name="bericht"></textarea>
+          </label>
+          <br />
+          <h3>Even checken</h3>
+          <label>
+            <input type="checkbox" />
+            Ik ga er mee akkoord dat je al mijn gegevens <br />deelt met wie je
+            ook maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+        </fieldset>
+        <button>Versturen</button>
+      </form>
+    </footer>
+  </body>
+</html>
 
-picture {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: -1;
-    overflow: hidden;
-}
-
-picture img {
-    width: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-/* Desktop */
-@media (min-width: 769px) {
-    picture img {
-        transform: translateY(-25%);
-    }
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-    picture img {
-        transform: translateY(0);
-    }
-}
-/**************************
-* MARK: Main
-**************************/
-
-main {
-  article {
-    display: block;
-    max-width: 24em;
-    min-width: 10em;
-    margin-left: 37%;
-    margin-top:10em;
-
-    &:hover {
-      cursor:
-        url("/images/handje.svg") 16 16,
-        auto;
-    }
-  }
-
-  ul {
-    grid-template-columns: 10fr 10fr; repeat(auto-fit, minmax(min(16em, 100%), 1fr));
-    display:grid;
-  	gap:1.5em;
-
-    &:hover {
-      cursor: pointer;
-    }
-  }
-  li{  
-    list-style-type: none;
-    max-width:32em;
-	  display:grid;
-    grid-template-columns:10fr max-content;
-	  grid-template-rows:auto auto auto 1fr auto;
-  }
-}
-
-footer {
-  form {
-    margin-block-start: 1em;
-    color: white;
-    max-width: 100em;
-    display: grid;
-    place-items: center;
-  }
-  label {
-    display: grid;
-    gap: 0.5em;
-    margin-block-end: 0.3em;
-  }
-  label:has(input[type="checkbox"]) {
-    display: flex;
-    align-items: baseline;
-  }
-  textarea {
-    field-sizing: content;
-    min-height: 6lh;
-    padding: 1em;
-    caret-color: black;
-  }
-  fieldset {
-    background: rgb(80, 45, 31);
-    margin-block-end: 2.5em;
-    border: none;
-    width: 20em;
-  }
-  legend {
-    background: inherit;
-    font-size: 1.5em;
-    margin-left: -12px;
-    margin-right: -12px;
-    padding: 2em 7.5em 0em 7.5em;
-    text-align: center;
-    font-weight: bold;
-  }
-  button {
-    width: 30em;
-    height: 200%;
-    color: black;
-    font-size: 16px;
-  }
-  .checkbox {
-    background-color: pink;
-  }
-}
-
-/**************************
-* MARK: Section ...
-**************************/
 
 
 
