@@ -20,17 +20,15 @@ En na het opnieuw volgen van deze stappen ben ik op dag 2 geëindigd met:
 
 Waar ben ik tegenaan gelopen tijdens deze dag? Ik ben dus heel onbewust begonnen met mijn website coderen op desktop formaat waardoor het dus nu een uitdaging is om een mobile versie te maken ipv van mobile naar desktop. Na zelf veel proberen met in de min werken (wat dus niet lukte) heb ik chatgpt om hulp gevraagd en uiteindelijk na een paar herstel opdrachten zijn we tot een werkende oplossing gekomen, hierbij heb ik uiteraard niet alleen het antwoord opgenomen maar ook gelezen waarom dit de oplossing is om hier ook echt wat van te leren.:<img width="1042" height="743" alt="Scherm­afbeelding 2026-12-28 om 15 54 52" src="https://github.com/user-attachments/assets/8af9fcbc-a0b2-4d0e-a297-1600c8ae23ad" />
 <img width="812" height="704" alt="Scherm­afbeelding 2026-12-28 om 15 55 00" src="https://github.com/user-attachments/assets/176799dd-efb0-4eb0-bcb6-a1b2f1e76a2d" /> <br>
-Nu dit werkt kan ik eindelijk verder gaan kijken met een ook redelijk juist geschaalde mobile versie achtergrond:
+Nu dit werkt kan ik eindelijk verder gaan kijken met een ook redelijk juist geschaalde mobile versie achtergrond:<br>
 <img width="263" height="426" alt="Scherm­afbeelding 2026-12-28 om 16 20 49" src="https://github.com/user-attachments/assets/2d2811a0-a962-455f-a9ba-56ec091141be" />
 
+Na het volgen van deze stappen ben ik op dag 3 geëindigd met:
 
-
-
-
-
-
-
-
+<img width="374" height="846" alt="Scherm­afbeelding 2026-12-29 om 16 25 23" src="https://github.com/user-attachments/assets/0455db56-263e-4f3b-bf34-72d7ea00aafc" />
+<img width="366" height="715" alt="Scherm­afbeelding 2026-12-29 om 16 25 33" src="https://github.com/user-attachments/assets/0e6e00a3-1782-4c68-9a8a-9015cc49ec28" />
+Waar ik tegenaan liep deze dag: Ik vond het nog best moeilijk om uit te vogelen hoe ik ervoor kon zorgen dat ik 2 columns kreeg op desk en 1 op mobile. Zelfs na het opnieuw volgen van het practicum. Maar uiteindelijk met hier en daar een beetje uitleg van Chatgpt is het gelukt, ik vraag dan aan 
+Chatgpt hoezo iets dan wel werkt, zodat ik er dan ook echt van leer. Hierdoor wist ik bij andere plekken ook heel goed wat ik toe moest passen om het werkend te maken. 
 
 
 ---
